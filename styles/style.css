@@ -1,7 +1,83 @@
 * {
-    padding: 0px;
-    margin: 0px;
+  padding: 0px;
+  margin: 0px;
 }
 .font {
-    font-family: "Poppins", sans-serif;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+.banner {
+  background-color: black;
+  color: white;
+  margin: 50px 0px 100px 0px;
+  border-radius: 30px;
+}
+.banner-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 33px 17px 0px 125px;
+}
+.banner-title {
+  font-size: 4.37rem;
+  font-weight: bold;
+  line-height: 75px;
+}
+.banner-description {
+  font-size: 1rem;
+  color: gray;
+  line-height: 30px;
+  margin-top: 20px;
+  width: 541px;
+}
+.banner-btn {
+  font-size: 1.2rem;
+  font-weight: 500;
+  border: none;
+  color: white;
+  background-color: #dd0000;
+  padding: 16px 26px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 30px;
+}
+.banner-btn:hover {
+  color: #dd0000;
+  background-color: white;
+  border: 1px solid #dd0000;
+  transition-duration: 0.4s;
+}
+.img {
+  max-width: 100%;
+}
+
+@media screen and (max-width: 576px) {
+  .banner {
+    margin: 20px 5px 0px 5px;
+  }
+  .banner-container {
+    flex-direction: column;
+    padding: 20px 10px 0px 10px;
+  }
+  .banner-title {
+    font-size: 4rem;
+    font-weight: bold;
+    text-align: center;
+  }
+  .banner-description {
+    width: 450px;
+    text-align: center;
+  }
+  .btn-con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+  }
+  .img {
+    margin-top: 30px;
+  }
 }
