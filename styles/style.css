@@ -131,8 +131,6 @@ body {
   color: #464646;
 }
 
-
-
 @media screen and (max-width: 576px) {
   .banner {
     margin: 20px 5px 0px 5px;
@@ -173,9 +171,9 @@ body {
     margin: 0px 40px;
   }
   .upcoming-right {
-  flex: 1;
-  display: grid;
-  grid-template-columns: repeat(1, 1fr);
-  gap: 20px;
-}
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+  }
 }
