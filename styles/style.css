@@ -5,7 +5,11 @@
 .font {
   font-family: "Poppins", sans-serif;
 }
-body {
+header {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+main {
   max-width: 1500px;
   margin: 0 auto;
 }
@@ -131,6 +135,40 @@ body {
   color: #464646;
 }
 
+/* Footer */
+
+.footer {
+  background-color: black;
+  margin-top: 110px;
+}
+.foot {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 110px 370px;
+}
+.foot-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+}
+.foot-ul {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.foot-ul li {
+  list-style: none;
+}
+.foot-ul li a {
+  text-decoration: none;
+  color: gray;
+}
+hr {
+  margin: 40px 0px;
+  border: 1px solid rgb(31, 31, 31);
+}
+
 @media screen and (max-width: 576px) {
   .banner {
     margin: 20px 5px 0px 5px;
@@ -174,6 +212,16 @@ body {
     flex: 1;
     display: grid;
     grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+  }
+
+  /* Footer */
+  .foot {
+    max-width: 100%;
+    padding: 50px 30px;
+  }
+  .foot-ul {
+    flex-direction: column;
     gap: 20px;
   }
 }
